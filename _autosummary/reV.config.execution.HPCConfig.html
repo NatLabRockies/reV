@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>reV.config.execution.HPCConfig &mdash; reV 0.19.0 documentation</title>
+  <title>reV.config.execution.HPCConfig &mdash; reV 0.20.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -14,7 +14,7 @@
   
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../_static/documentation_options.js?v=cbfb3150"></script>
+      <script src="../_static/documentation_options.js?v=b52c616d"></script>
       <script src="../_static/doctools.js?v=fd6eb6e6"></script>
       <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -1001,7 +1001,7 @@ Specifically, the string will be resolved if it starts  with
 is returned unchanged, so this function <em>is</em> safe to call on any
 string, even ones that do not resemble a path.</p>
 <p>This method delegates the “resolving” logic to
-<a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path.resolve" title="(in Python v3.14)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">pathlib.Path.resolve()</span></code></a>. This means the path is made
+<a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path.resolve" title="(in Python v3.15)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">pathlib.Path.resolve()</span></code></a>. This means the path is made
 absolute, symlinks are resolved, and “<code class="docutils literal notranslate"><span class="pre">..</span></code>” components are
 eliminated. If the <code class="docutils literal notranslate"><span class="pre">path</span></code> input starts with “<code class="docutils literal notranslate"><span class="pre">./</span></code>” or
 “<code class="docutils literal notranslate"><span class="pre">..</span></code>”, it is assumed to be w.r.t the config directory, <em>not</em>

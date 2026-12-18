@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>reV.losses.utils.convert_to_full_month_names &mdash; reV 0.19.0 documentation</title>
+  <title>reV.losses.utils.convert_to_full_month_names &mdash; reV 0.20.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -14,7 +14,7 @@
   
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../_static/documentation_options.js?v=cbfb3150"></script>
+      <script src="../_static/documentation_options.js?v=b52c616d"></script>
       <script src="../_static/doctools.js?v=fd6eb6e6"></script>
       <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -654,9 +654,9 @@
 <dl class="py function">
 <dt class="sig sig-object py" id="reV.losses.utils.convert_to_full_month_names">
 <span class="sig-name descname"><span class="pre">convert_to_full_month_names</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">month_names</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/reV/losses/utils.html#convert_to_full_month_names"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#reV.losses.utils.convert_to_full_month_names" title="Link to this definition"></a></dt>
-<dd><p>Format an iterable of month names to match those in <a class="reference external" href="https://docs.python.org/3/library/calendar.html#module-calendar" title="(in Python v3.14)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">calendar</span></code></a>.</p>
+<dd><p>Format an iterable of month names to match those in <a class="reference external" href="https://docs.python.org/3/library/calendar.html#module-calendar" title="(in Python v3.15)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">calendar</span></code></a>.</p>
 <p>This function will format each input name to match the formatting
-in <a class="reference external" href="https://docs.python.org/3/library/calendar.html#calendar.month_name" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">calendar.month_name</span></code></a> (upper case, no extra whitespace), and
+in <a class="reference external" href="https://docs.python.org/3/library/calendar.html#calendar.month_name" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">calendar.month_name</span></code></a> (upper case, no extra whitespace), and
 it will convert all abbreviations to full month names. No other
 assumptions are made about the inputs, so an input string “  abc ”
 will get formatted and passed though as “Abc”.</p>
@@ -667,8 +667,8 @@ Month names can be unformatted and contain 3-letter month
 abbreviations.</p>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
-<dd class="field-even"><p><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">list</span></code></a> – A list of month names matching the formatting of
-<a class="reference external" href="https://docs.python.org/3/library/calendar.html#calendar.month_name" title="(in Python v3.14)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">calendar.month_name</span></code></a> (upper case, no extra whitespace).
+<dd class="field-even"><p><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">list</span></code></a> – A list of month names matching the formatting of
+<a class="reference external" href="https://docs.python.org/3/library/calendar.html#calendar.month_name" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">calendar.month_name</span></code></a> (upper case, no extra whitespace).
 Abbreviations are also converted to a full month name.</p>
 </dd>
 </dl>

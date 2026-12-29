@@ -155,5 +155,5 @@ omit = [
 
 
 [tool.pytest.ini_options]
-addopts = "--disable-warnings"
+addopts = "--disable-warnings --assert=plain"
 testpaths = ["tests"]

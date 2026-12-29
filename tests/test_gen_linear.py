@@ -9,6 +9,7 @@ import os
 
 import numpy as np
 import pytest
+
 from rex import Resource
 
 from reV import TESTDATADIR

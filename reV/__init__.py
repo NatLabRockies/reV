@@ -10,7 +10,8 @@ import sys
 
 # Temporary while these packages implement lazy loading compatibility
 if hasattr(sys, "set_lazy_imports_filter"):
-    lazy_exceptions = "pathlib", "pytest", "_pytest", "pandas", "numpy", "pyarrow"
+    lazy_exceptions = ("pathlib", "pytest", "_pytest", "pandas", "numpy",
+                       "pyarrow")
     sys.set_lazy_imports_filter(
         lambda importing, imported, fromlist:
             not imported.startswith(lazy_exceptions))

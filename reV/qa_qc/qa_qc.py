@@ -77,7 +77,7 @@ class QaQc:
             Additional plotting kwargs
         """
         out_dir = os.path.join(
-            out_root, os.path.basename(summary_csv).rstrip(".csv")
+            out_root, os.path.basename(summary_csv).removesuffix(".csv")
         )
         if not os.path.exists(out_dir):
             os.makedirs(out_dir, exist_ok=True)
